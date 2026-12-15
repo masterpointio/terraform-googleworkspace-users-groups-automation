@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.1](https://github.com/masterpointio/terraform-googleworkspace-users-groups-automation/compare/v0.3.0...v0.3.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **ci:** run tf-test on pull_request ([#31](https://github.com/masterpointio/terraform-googleworkspace-users-groups-automation/issues/31)) ([7b9bc10](https://github.com/masterpointio/terraform-googleworkspace-users-groups-automation/commit/7b9bc10562e90dc520171fc4fac910b0c77a5456))
+
 ## [0.3.0](https://github.com/masterpointio/terraform-googleworkspace-users-groups-automation/compare/v0.2.0...v0.3.0) (2026-10-05)
 
 
