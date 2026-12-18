@@ -26,7 +26,7 @@ lint:
     - isort@9.0.2
     - ruff@0.17.6
     - renovate@45.6.5
-    - tofu@1.13.11
+    - tofu@1.13.12
     - actionlint@1.7.12
     - checkov@3.4.12
     - git-diff-check
